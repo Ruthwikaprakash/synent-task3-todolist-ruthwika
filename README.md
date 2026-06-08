@@ -1,14 +1,40 @@
-To Do List
+# To Do List Application
 
-A Python-based To Do List application developed as part of the Synent Technologies Python Development Internship.
+A command-line To Do List application built using Python to manage daily tasks efficiently.
 
-Features
-- Add tasks
-- Delete tasks
-- View tasks
+## Features
 
-Tech Stack
-- Python
+* Add tasks
+* View tasks
+* Delete tasks
+* User-friendly menu interface
+* Continuous task management until exit
 
-Author
+## Technologies Used
+
+* Python
+
+## How to Run
+
+1. Clone the repository
+2. Open terminal
+3. Run:
+
+python main.py
+
+## Menu Options
+
+1. View Tasks
+2. Add Task
+3. Delete Task
+4. Exit
+
+## Example Usage
+
+* Add new tasks
+* View existing tasks
+* Remove completed tasks
+
+## Author
+
 Ruthwika Malyakula
